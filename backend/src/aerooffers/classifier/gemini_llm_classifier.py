@@ -19,8 +19,8 @@ class GeminiLLMClassifier:
 
     name: str = "gemini_llm"
 
-    _DEFAULT_MODEL = "gemini-2.5-flash-lite"
-    _TEMPERATURE = 0
+    _DEFAULT_MODEL = "gemini-3.5-flash-lite"
+    _TEMPERATURE = 1.0
 
     def __init__(self) -> None:
         api_key = os.getenv("GEMINI_API_KEY")
