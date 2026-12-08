@@ -14,10 +14,10 @@ dependencies = [
     "scrapy==2.20.0",
     "twisted==26.10.0",
     "azure-cosmos==4.17.1",
-    "azure-identity==1.27.0",
+    "azure-identity==1.27.1",
     "azure-storage-blob==12.31.1",
     "defusedxml==0.7.1",
-    "google-genai==3.6.1",
+    "google-genai==3.7.0",
     "python-dotenv==1.2.4",
 ]
 
