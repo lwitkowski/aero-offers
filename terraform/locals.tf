@@ -31,7 +31,7 @@ locals {
   job_cron_expression = "17 3/11 * * *"
   job_replica_timeout = 1800
 
-  docker_image_tag = "0224dca"
+  docker_image_tag = "b0c2579"
 
   alert_email = "aero-offers@lukaszwitkowski.com"
 }
