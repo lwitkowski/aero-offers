@@ -49,14 +49,14 @@ lint = [
 
 [package.metadata]
 requires-dist = [
-    { name = "azure-cosmos", specifier = "==4.17.1" },
+    { name = "azure-cosmos", specifier = "==4.17.2" },
     { name = "azure-identity", specifier = "==1.27.1" },
     { name = "azure-storage-blob", specifier = "==12.31.1" },
     { name = "defusedxml", specifier = "==0.7.1" },
     { name = "flask", specifier = "==3.1.3" },
     { name = "flask-cors", specifier = "==6.0.5" },
     { name = "flask-headers", specifier = "==1.0" },
-    { name = "google-genai", specifier = "==3.9.0" },
+    { name = "google-genai", specifier = "==3.12.0" },
     { name = "gunicorn", specifier = "==27.0.1" },
     { name = "jinja2", specifier = "==3.1.6" },
     { name = "nltk", specifier = "==3.10.4" },
@@ -279,15 +279,15 @@ wheels = [
 
 [[package]]
 name = "azure-cosmos"
-version = "4.17.1"
+version = "4.17.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d0/6d/5604820fa3417d98e61c57d07447500fce600d10695bed02f396c2d548b7/azure_cosmos-4.17.1.tar.gz", hash = "sha256:d692928a54d88163e96d41d8f899229ca2f6a6bf21973ece2bfc1f72d4b4edd8", size = 2494950, upload-time = "2026-09-16T22:21:15.154Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e2/7d/c43d573226d12812ff6be396ec1b0fc7cab964dbd562a9dc7ead06e5046f/azure_cosmos-4.17.2.tar.gz", hash = "sha256:3754c0499cd3a59eec12d8f7dbac91981ecb1dd7ca4982cde5dfb0041424d8cd", size = 2524219, upload-time = "2026-12-16T15:47:29.422Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ca/04/d99d0b32c9265d0890b071fc062ae76c0dedc94a8071b9c36c8b0962d6a2/azure_cosmos-4.17.1-py3-none-any.whl", hash = "sha256:a33b796d055d1923b6dc7b6195aa1cfb5ae786dbc38771bb4ad702b0e5ec18db", size = 505766, upload-time = "2026-09-16T22:21:17.575Z" },
+    { url = "https://files.pythonhosted.org/packages/3f/9a/8336d08b577677ff4be14e01e07adba7e10121a0814b1ae352fa1dd304ed/azure_cosmos-4.17.2-py3-none-any.whl", hash = "sha256:5534bc48e477b4d1c3568058b3ea6889871269730d8b0bb3c9f10a74f4123ef2", size = 508329, upload-time = "2026-12-16T15:47:31.706Z" },
 ]
 
 [[package]]
@@ -722,7 +722,7 @@ requests = [
 
 [[package]]
 name = "google-genai"
-version = "3.9.0"
+version = "3.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -736,9 +736,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5e/9c/812fd7b95ce5d8f9ce30cb1bb0e53d5fb3a9d0dca9f5a88123054a026f3c/google_genai-3.9.0.tar.gz", hash = "sha256:959cf5e51d1efd1546d689b764a59a01149ce64264bbfc08289de05035e48b44", size = 925263, upload-time = "2026-12-10T00:04:06.397Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8c/47/e6300a3eacb9fe8bae0e275f588feeee9437975e6287e6cc3443a8c1b95b/google_genai-3.12.0.tar.gz", hash = "sha256:e233c0abebb06674a3f6f93ba1c98c6886f98b515e68b254a3f5a7d71962dd78", size = 939684, upload-time = "2026-12-18T16:51:05.432Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3d/d2/93b4b34172ac771aa2dc3908f2f752fc9ca4a33828ad376964120ece275e/google_genai-3.9.0-py3-none-any.whl", hash = "sha256:d5366ff26f7849b3c3eaa65b3f2bc9ae8c0c81fee23ed4c1d1dc9e3e5cb9fae9", size = 1538904, upload-time = "2026-12-10T00:04:04.419Z" },
+    { url = "https://files.pythonhosted.org/packages/02/3a/48e21f0b28e4d7d6583bb2a8ce11a0d140a76f65defd0ddaf5c0cca2c66e/google_genai-3.12.0-py3-none-any.whl", hash = "sha256:5e4568139b26829212b5925462a3d3d17d76f68958289b44575a9c80fb01103c", size = 1581887, upload-time = "2026-12-18T16:51:03.161Z" },
 ]
 
 [[package]]
