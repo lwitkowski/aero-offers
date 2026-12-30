@@ -27,13 +27,13 @@ dev = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "assertpy==2.36.1",
-    "testcontainers[cosmosdb]==4.15.0",
+    "testcontainers[cosmosdb]==4.16.0",
 ]
 lint = [
     "ruff>=0.17.8",
     "mypy>=2.5.0",
     "types-requests==2.33.0.20261030",
-    "types-defusedxml==0.7.0.20260504",
+    "types-defusedxml==0.7.0.20261226",
     "types-flask-cors==6.0.3.20260712",
     "types-assertpy==1.1.0.20261102",
 ]
